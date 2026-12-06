@@ -4,7 +4,7 @@
 def count_items(items: list) -> int:
     """Count total number of items in the cart."""
     count = 0
-    # Bug: off-by-one error misses the last item
-    for i in range(len(items) - 1):
+    # Corrected: range(len(items)) includes the last item
+    for i in range(len(items)):
         count += 1
     return count
